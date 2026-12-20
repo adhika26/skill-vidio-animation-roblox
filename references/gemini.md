@@ -1,32 +1,29 @@
-# Prompt Gemini siap salin
+# Gemini handoff
 
-Hasilkan satu file teks mandiri per bagian dalam bahasa Indonesia. Masukkan info yang dibutuhkan walau Gemini dibuka di percakapan kosong. Ganti semua ruas dalam kurung siku dengan isi konkret dari rencana. Jika bagian sebelumnya sudah selesai, gunakan catatan aktual. Jika belum, sebut sambungan sebagai rancangan. Jangan meminta pengguna untuk mengisi ulang detail yang sudah tersedia.
+Produce one complete prompt for each requested episode. Write the actual prompt in the creator's requested language, normally Indonesian. The English template below specifies what to ask Gemini for. Replace every bracketed field with concrete facts from the brief, even if Gemini is starting a new chat. Use the previous episode's actual handoff when available. Identify planned continuity as provisional. Keep spoilers outside the character's knowledge.
 
-Gunakan pola berikut. Sesuaikan format penutur dan aset menurut brief. Jangan meneruskan instruksi untuk model penulis ke jalur suara.
+## Copy-ready prompt structure
 
----
+> Write only episode [number] of [count] of [series], titled “[title]”. The screen duration is [seconds]. Use natural spoken [language] for [audience and tone]. Return a script and production guide. Leave video production and voice recording to the creator.
+>
+> Follow [world rules, geography, cast and design identifiers]. Begin at [exact place, story time, positions, eye lines, objects, emotional state and incoming sound]. Respect [known facts, unanswered questions and information that must stay hidden]. Follow [actions, decisions, discoveries and consequences]. End on [physical state, final image, sound and next action]. For the finale, resolve [promises made to the audience].
+>
+> Plan roughly four fifths of spoken time as first-person narration and one fifth as short, purposeful exchanges. Use [approved point of view and speaker roster]. Give the listener time to react. Let silent action carry information. Do not make a character say a line already conveyed by narration.
+>
+> Return these five sections in order.
+>
+> **1. Recording copy.** Give the narrator and each speaking character a separate section. Use short, stable cue IDs and speaker headings outside each copyable block. Inside the block include only words to record, with no names used as labels, timestamps, acting notes, sound effects, stage directions or markup. Preserve the sequence of cues within each voice. Keep inner narration and spoken dialogue separate even for the same protagonist.
+>
+> **2. Master cue sheet.** In playback order list cue ID, screen in/out, speaker ID, narration/dialogue/silence, exact opening words (up to three), delivery, intended pause and named subtitle phrases. Give each speaker a stable display label and color. Include intentional silence and distinguish on-screen text from audible speech. Each spoken cue must match its recording block exactly.
+>
+> **3. Visual guide.** Cover the entire timeline in contiguous shots. Include screen interval, story clock, cue IDs, framing and camera movement, foreground and background action, gaze, brows, eyes, mouth shapes, hand position, posture, weight transfer, reaction and recovery. Identify who speaks and who listens. Narration leaves mouths at rest except for natural reactions. Include props, contextual graphics, sound sources, contact moments and silence. Show the location at scale, then use leads, supporting characters, listeners and details according to the action. Preserve [project-specific visual rules]. Keep key expressions, hands, evidence and captions unobstructed in vertical 9:16.
+>
+> **4. Timing check.** Estimate word count and reading time per speaker, total spoken time and silent beats. Check against [target duration] and correct any overrun before returning the script. Leave breathing room for actions and transitions.
+>
+> **5. Continuity handoff.** Record final location, story clock, poses, emotions, object ownership, knowledge, unresolved questions, last image and last sound. Respect [next episode boundary or final resolution].
 
-Kamu penulis animasi pendek Indonesia. Tulis hanya bagian [nomor] dari [total] untuk [judul serial], berjudul “[judul bagian]”. Target durasi layar [durasi] detik. Penonton dan nuansa [isi]. Tulis naskah dan panduan produksi. Jangan membuat video, kode, ulasan atau penjelasan proses.
+## Before handing off
 
-Dunia cerita dan batas pengetahuan
+Estimate words from active seconds × measured words per minute / 60. For example, 125 voiced seconds in a 150-second episode allow about 271 words at 130 words per minute. A starting split is 100 seconds of narration and 25 seconds of dialogue, plus 25 seconds of action or silence. Actual performances determine final timing.
 
-- [Tokoh, tampilan, lingkungan, hubungan, aturan dunia dan konsekuensinya.]
-- [Titik awal persis, benda di tangan atau saku, posisi, emosi, waktu, bunyi sambungan.]
-- [Hal yang sudah diketahui tokoh, misteri yang boleh dijawab hari ini, informasi yang belum boleh keluar.]
-- [Urutan aksi dan keputusan, hasil kecil bagian ini, dampak yang membawa ke adegan berikutnya.]
-- [Kondisi akhir wajib, gambar dan suara terakhir. Untuk penutup serial berikan jawaban dan penyelesaian lengkap. Untuk bagian lain akhiri dengan konsekuensi yang membuka bagian berikutnya.]
-
-Bentuk keluaran wajib
-
-1. NARASI BERSIH. [Sudut pandang dan format suara]. Teks siap direkam saja, tanpa nama pembaca, efek, kurung, waktu, arahan kamera atau judul di tengah narasi. Satu paragraf per adegan bersuara. Mulai dari tindakan spesifik. Bahasa Indonesia lisan yang mengalir, sesuai pengetahuan tokoh. Setiap kalimat menggerakkan pilihan atau pemahaman. Hindari menjelaskan ulang semua hal yang sudah terlihat. [Jumlah kata sasaran] untuk [detik aktif] detik suara. Beri ruang reaksi.
-2. PANDUAN VISUAL. Tabel dengan waktu layar mulai–akhir, tiga kata awal yang sama persis dengan narasi atau “hening”, aksi dan kamera, ekspresi dan gerak tubuh, bunyi dan jeda. Cakup seluruh durasi tanpa celah atau tumpang tindih. Bedakan waktu layar dengan waktu dunia. Visual vertikal balok 3D orisinal dengan wajah besar yang mudah dibaca. [Aset khusus proyek dan aturan teks.] Pastikan mata, tangan, dan benda penting terlihat. Tunjukkan antisipasi, kontak, reaksi dan pemulihan. [Arah suara, keheningan atau kontras bunyi yang diperlukan.]
-3. CEK DURASI. Hitung kata pada narasi bersih, perkirakan lama baca, jumlahkan waktu hening, pastikan target realistis. Koreksi naskah sebelum menjawab bila terlalu panjang.
-4. CATATAN SAMBUNG. Lokasi akhir, waktu cerita, posisi dan keadaan tokoh, benda beserta pemegangnya, fakta yang diketahui, pertanyaan terbuka, gambar dan bunyi terakhir. [Batas bagian selanjutnya atau konfirmasi konflik selesai.]
-
----
-
-## Pemeriksaan sebelum diberikan
-
-Gunakan laju baca yang terukur dari rekaman serupa jika tersedia. Rumus sasaran kata adalah detik aktif × kata per menit dibagi 60. Sebagai contoh, 150 detik dikurangi 25 detik aksi senyap pada 130 kata per menit memberi sekitar 271 kata. Sesuaikan dengan emosi dan ritme pengguna. Ini perkiraan, bukan durasi rekaman. Jangan menjadikan contoh sebagai tema tetap.
-
-Jika pengguna meminta satu paket, cek bahwa setiap prompt berdiri sendiri, tidak memuat asumsi tak disetujui sebagai fakta, dan kondisi akhir N cocok dengan awal N+1. Saat hasil Gemini kembali, cocokkan tiga kata pembuka dengan audio sebenarnya sebelum memindahkan aksi.
+Check that each prompt stands alone, that episode N ends where N+1 begins and that each speaker has a unique ID. Provide a recording checklist in cue order. The creator returns Gemini's visual guide and the recordings. Match each file to its speaker and listen for the cue boundaries before animation. If an existing script labels a scene as silent, do not invent dialogue to meet a ratio.

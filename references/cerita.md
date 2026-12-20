@@ -1,23 +1,24 @@
-# Dari ide ke serial
+# Story development
 
-## Ketika diminta mencari tema
+## Choose a concept
 
-Jika tema belum dipilih, ajukan tiga ide berbeda menurut kebutuhan penonton. Untuk tiap ide beri satu kalimat pembuka, gambar yang langsung dipahami dalam tiga detik, tujuan tokoh, pertanyaan utama, perkembangan yang cukup untuk jumlah episode, dan alasan penonton ingin lanjut. Bandingkan variasi lokasi, kekuatan konflik dan kemampuan menyelesaikan misteri. Rekomendasikan satu. Jangan menjanjikan viral atau angka retensi. Gunakan riset terbaru hanya bila diminta atau saat mengklaim tren terkini.
+If the creator wants ideas, offer three distinct options for the intended audience. For each, describe one opening line, an immediately readable visual in the first three seconds, the lead's goal, the central question and how it can sustain the planned length. Compare possible locations, stakes and endings. Recommend one and explain why. Do not promise viral reach or a particular retention rate. Check current sources when making claims about trends.
 
-Jika pengguna sudah memberi tema, langsung kembangkan. Jangan memaksa cerita baru memakai aturan survival, interval waktu, latar atau petunjuk dari contoh lama. Ketika pengguna meminta rekomendasi saja, bedakan rencana dengan persetujuan produksi.
+If a theme is already chosen, develop it directly. Default to family-friendly stories for Indonesian teens and general audiences. For an unspecified series, propose seven connected episodes around 150 seconds each, one per day. Respect a different brief. Plan character roles by story need. An extra can convey scale without a line. A supporting character should change a decision, reveal a clue or show a consequence.
 
-## Rancang dari akhir
+## Work back from the ending
 
-1. Tentukan jawaban, kemenangan atau kerugian yang membuat penutup bermakna. Untuk misteri, tulis kebenaran khusus penulis terpisah dari hal yang diketahui tokoh.
-2. Susun tabel bagian, judul, durasi layar, rentang waktu cerita, kondisi awal, tujuan, tindakan, konsekuensi, petunjuk atau kemajuan, gambar dan bunyi terakhir, sambungan berikut. Satu episode harus punya hasil kecil meski persoalan besarnya belum selesai. Jangan mengisi semua bagian dengan bahaya yang sama.
-3. Periksa semua petunjuk. Catat saat muncul, salah tafsir yang masuk akal, dan kapan makna terungkap. Penutup harus menjawab janji pembuka tanpa solusi mendadak. Untuk komedi atau petualangan, bayar lelucon atau selesaikan tujuan alih-alih memaksa kejutan.
-4. Cocokkan akhir dan awal berurutan. Arah pandang, tangan pemegang, lokasi, luka, pintu, jam, pencahayaan dan suara harus cocok. Lanjutkan dampak aksi satu kali. Hindari mengulang pengantar atau menayangkan benturan dua kali.
-5. Bila jadwal diminta, gunakan Hari 1 sampai Hari N atau tanggal dan zona waktu yang disepakati. Jangan menggunakan tanggal unggah proyek lama.
+1. Settle what the ending resolves. For mysteries, separate the writer's answer from each character's knowledge. Track where each clue first appears, how it can be misread and when its meaning becomes clear.
+2. Map each episode's title, screen duration, story clock, starting state, choice, consequence, progress, final image and sound, and next opening action. Give each part a local payoff. Vary how pressure develops. Finish the central conflict in the last part.
+3. Sketch the geography of connected locations. Name landmarks, entrances and sight lines. Decide when a wide shot, a supporting reaction or an object insert can replace exposition. Use crowds only when consistent with the scene.
+4. Preserve gaze direction, held objects, injuries, doors, clocks, lighting and sound across cuts and episodes. Continue the result of a previous action without replaying the same impact.
+5. For schedules, use day numbers or the creator's chosen dates and time zone. Do not import another project's release dates.
 
-## Folder per proyek
+## Project records
 
-Simpan Rencana.md, ASET.md, KONTINUITAS.md, dan Prompt-01.txt sampai nomor yang diminta. Simpan setiap video dalam Part-01, Part-02 dan seterusnya. Jika hanya diminta diskusi, cukup sampaikan di chat.
+Create files only when the assignment calls for them. Keep one project directory per series. Use `Rencana.md` for the plan, `Prompt-01.txt` onward for the standalone prompts and `Part-01/` onward for production.
 
-Catatan ASET.md memuat identitas dunia dan daftar aset dengan kolom ID lokal, fungsi untuk cerita, desain atau karakter bunyi, asal, lokasi file, serta episode pemakaian. Buat dari kosong pada proyek baru. Pisahkan kode alat umum dari direktori model dan audio proyek. Pastikan ciri protagonis terbaca dari siluet, tiap lokasi punya penanda ruang dan tiap suara penting bisa dibedakan. Cek kemiripan desain dengan seri terdahulu bila catatan tersedia. Jangan membuka aset serial lain untuk dijadikan bahan proyek baru.
+- **ASET.md** tracks local asset IDs, function, source, file, appearance or sound and episodes used. Include the cast, speaker IDs, caption colors, costume details and location landmarks. Separate creative files from reusable technical tools. A new theme gets its own asset inventory.
+- **KONTINUITAS.md** tracks series rules, latest approved changes, last completed episode and what comes next. For each episode record planned versus actual events, voice versions, story time, location, physical and emotional state, possessions and hands, knowledge by character, open questions, final frame and sound, and the next action. Link outputs and handoff frames with relative paths. Keep previous entries. Update downstream prompts to match the approved result.
 
-Catatan KONTINUITAS.md menyimpan ketentuan serial, bagian selesai terakhir, bagian berikutnya, revisi terkini, dan satu entri per bagian. Isi tiap entri dengan status rencana atau aktual, versi narator, waktu dunia, aturan aktif, lokasi, posisi dan emosi, tangan dan inventaris, apa yang diketahui, pertanyaan terbuka, gambar akhir, bunyi akhir serta aksi pertama yang tepat untuk berikutnya. Catat jalur relatif hasil dan gambar sambungan. Pertahankan entri lain saat memperbarui. Jika naskah aktual berbeda dari rencana, sesuaikan prompt berikutnya agar sambung tanpa menimpa keputusan kreator.
+Keep a short preview's changes in its own notes until the creator adopts them. A preview can demonstrate an approach without changing the approved storyline.

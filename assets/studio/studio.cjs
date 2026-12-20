@@ -12,6 +12,10 @@ const config=()=>JSON.parse(fs.readFileSync('episode.json','utf8').replace(/^\uF
 function decode(file){return ffmpeg(['-i',file,'-ac','1','-ar',String(R),'-f','s16le','-'])}
 function plan(c){
  assert(Number.isFinite(c.seconds)&&c.seconds>0&&Number.isInteger(c.seconds*fps),'Durasi tidak valid')
+ if(c.voices!==undefined){
+  assert(c.voice==null && c.cuts==null,'Use voices or legacy voice/cuts, never both')
+  return require('./sync.cjs').voices(c.voices,c.seconds,decode,R)
+ }
  if(c.voice===null)return {rows:[],dst:Buffer.alloc(Math.round(c.seconds*R)*2)}
  return require('./sync.cjs')(decode(c.voice),c.seconds,c.cuts,R)
 }
@@ -89,10 +93,16 @@ async function main(){
  if(action==='engine'){require('esbuild').buildSync({entryPoints:['engine.js'],nodePaths:(process.env.NODE_PATH||'').split(path.delimiter).filter(Boolean),bundle:true,write:false});console.log('Pustaka berhasil dikompilasi tanpa render');return}
  const c=config()
  if(action==='silence'){
-  assert(c.voice,'Pilih berkas narator')
-  const probe=cp.spawnSync(ff,['-hide_banner','-i',c.voice,'-vn','-af','silencedetect=noise=-42dB:d=0.18,volumedetect','-f','null','-'],{encoding:'utf8',windowsHide:true})
-  if(probe.status!==0)throw Error(probe.stderr||'FFmpeg tidak ditemukan')
-  console.log(probe.stderr);return
+  const sources=c.voices??[{speaker:'Narrator',file:c.voice}]
+  assert(Array.isArray(sources)&&sources.length,'Select at least one recording')
+  for(const {speaker,file} of sources){
+   assert(file,'Missing recording for '+speaker)
+   console.log(speaker,file)
+   const probe=cp.spawnSync(ff,['-hide_banner','-i',file,'-vn','-af','silencedetect=noise=-42dB:d=0.18,volumedetect','-f','null','-'],{encoding:'utf8',windowsHide:true})
+   if(probe.status!==0)throw Error(probe.stderr||'FFmpeg tidak ditemukan')
+   console.log(probe.stderr)
+  }
+  return
  }
  if(action==='sync'){console.table(plan(c).rows);return}
  if(action==='mix')return mix(c)

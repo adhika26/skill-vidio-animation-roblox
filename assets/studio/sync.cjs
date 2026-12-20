@@ -20,3 +20,21 @@ module.exports=function sync(pcm,seconds,cuts,rate=48000){
  assert.equal(used*2,pcm.length)
  return {dst,rows}
 }
+
+// Each recording is placed without time stretching or dropping samples.
+module.exports.voices=function voices(tracks,seconds,decode,rate=48000){
+ assert(Array.isArray(tracks)&&tracks.length,'Expected creator-supplied voice tracks')
+ const dst=Buffer.alloc(Math.round(seconds*rate)*2),rows=[]
+ for(const {speaker,file,cuts} of tracks){
+  assert(typeof speaker==='string'&&speaker.trim()&&typeof file==='string'&&file.trim(),'Missing speaker or recording')
+  const one=module.exports(decode(file),seconds,cuts,rate)
+  for(const row of one.rows){
+   const start=Math.round(row.layar*rate),end=Math.round(row.akhirLayar*rate)
+   const clash=rows.find(r=>r.layar<row.akhirLayar&&r.akhirLayar>row.layar)
+   if(clash)throw Error('Recording overlap at '+row.layar+'s: '+speaker+' / '+clash.speaker)
+   one.dst.copy(dst,start*2,start*2,end*2)
+   rows.push({...row,speaker,file})
+  }
+ }
+ return {dst,rows:rows.sort((a,b)=>a.layar-b.layar)}
+}
