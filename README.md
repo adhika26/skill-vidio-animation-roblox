@@ -1,4 +1,4 @@
-# Blok Cerita
+# skill-vidio-animation-roblox
 
 **A creator-led workflow for original 3D block animation.** Plan a connected short series, prepare a Gemini brief for every episode and turn your approved script and voice recordings into vertical videos with a coding agent.
 
