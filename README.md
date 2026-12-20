@@ -33,8 +33,8 @@ Format default: **9:16, 720 × 1280, 30 fps**. Bahasa materi default Bahasa Indo
 
 ## FAQ
 
-**Apakah Blok Cerita bisa dipakai untuk bikin animasi Roblox buat video?**
-Bisa. Blok Cerita adalah agent skill yang memandu coding agent membuat animasi 3D block gaya Roblox untuk video vertikal (Shorts, TikTok, Reels), dari perencanaan cerita sampai render. Karakter dan asetnya original, bukan aset resmi Roblox Corporation.
+**Apakah Blok Cerita skill animasi Roblox buat video (vidio)?**
+Ya. Blok Cerita adalah agent skill yang memandu coding agent membuat animasi 3D block gaya Roblox untuk video vertikal (Shorts, TikTok, Reels), dari perencanaan cerita sampai render. "Vidio" adalah ejaan populer untuk video yang sama. Karakter dan asetnya original, bukan aset resmi Roblox Corporation.
 
 **Aplikasi apa saja yang didukung?**
 Claude (upload ZIP di menu Skills), Claude Code, OpenCode, dan Codex.
