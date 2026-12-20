@@ -1,6 +1,6 @@
 ---
 name: blok-cerita
-description: Plan original vertical 3D block animation series, write episode prompts for Gemini, or render an approved visual guide with creator-supplied narrator and character recordings. Use for Indonesian TikTok and YouTube Shorts, expressive acting, named captions, speaker timing and episode continuity.
+description: Plan and render original Roblox-style 3D block animation videos for TikTok, YouTube Shorts, and Reels. Use for vertical 9:16 animated video series, episode prompts for Gemini, creator-supplied narrator and character voice recordings, expressive acting, named captions, speaker timing, and episode continuity.
 ---
 
 # Blok Cerita

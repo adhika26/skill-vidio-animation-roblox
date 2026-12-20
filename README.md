@@ -1,6 +1,10 @@
-# skill-vidio-animation-roblox
+# Blok Cerita — Skill Animasi Roblox buat Video (3D Block)
 
-**A creator-led workflow for original 3D block animation.** Plan a connected short series, prepare a Gemini brief for every episode and turn your approved script and voice recordings into vertical videos with a coding agent.
+**Blok Cerita** adalah agent skill untuk membuat **animasi Roblox gaya 3D block** menjadi **video vertikal 9:16** (YouTube Shorts, TikTok, Reels). Rencanakan cerita bersambung, siapkan prompt Gemini per episode, lalu ubah naskah dan rekaman suara kamu sendiri jadi video jadi dengan coding agent — Claude, Claude Code, OpenCode, atau Codex.
+
+![Agent skill](https://img.shields.io/badge/agent_skill-blok--cerita-3FB950?style=flat-square) ![Works with](https://img.shields.io/badge/works_with-Claude_Code_%C2%B7_OpenCode_%C2%B7_Codex-39C5CF?style=flat-square) ![Output](https://img.shields.io/badge/output-9%3A16_%C2%B7_720%C3%971280_%C2%B7_30fps-21262D?style=flat-square)
+
+**English:** A creator-led agent skill for original Roblox-style 3D block animation. Plan a connected short series, prepare a Gemini brief for every episode, and turn your approved script and voice recordings into vertical videos with a coding agent.
 
 [Download the skill ZIP](https://github.com/adhika26/skill-vidio-animation-roblox/raw/refs/heads/main/blok-cerita.zip) · [Skill instructions](SKILL.md) · [Production guide](references/studio.md)
 
@@ -15,6 +19,34 @@ Six frames from a ten-second pilot. A wide view establishes the evacuation, a su
 | ![A wider view of the clock repair shop](samples/workshop.jpg) | ![A close-up of the hand catching the coin](samples/catch.jpg) | ![The lead turns toward the clocks](samples/reaction.jpg) |
 
 These frames illustrate the visual standard. Each new story gets its own cast, setting, props and sound design. The preview images stay in this repository. The installable ZIP contains only the skill, guides and tools.
+
+## Ringkasan (Bahasa Indonesia)
+
+Blok Cerita cocok buat kamu yang mencari **skill animasi Roblox buat video** konten vertikal tanpa harus menganimasikan semuanya manual. Alurnya:
+
+1. **Rencanakan seri** — pilih tema; agent memetakan ending, identitas visual, arc episode, dan handoff ke episode berikutnya.
+2. **Prompt Gemini** — agent menulis brief produksi mandiri per episode: narasi, dialog, arah kamera, ekspresi, gestur, dan kontinuitas.
+3. **Rekam suara** — kamu menyediakan rekaman narator dan tiap karakter (misalnya dari ElevenLabs); agent mempertahankan kata dan tempo aslinya.
+4. **Render lokal** — agent menulis scene dan efek, menyinkronkan suara, menggambar named captions, memeriksa frame, lalu mengekspor cut yang diminta.
+
+Format default: **9:16, 720 × 1280, 30 fps**. Bahasa materi default Bahasa Indonesia dan bisa diubah di brief. Semua proses render berjalan lokal di komputer kamu.
+
+## FAQ
+
+**Apakah Blok Cerita bisa dipakai untuk bikin animasi Roblox buat video?**
+Bisa. Blok Cerita adalah agent skill yang memandu coding agent membuat animasi 3D block gaya Roblox untuk video vertikal (Shorts, TikTok, Reels), dari perencanaan cerita sampai render. Karakter dan asetnya original, bukan aset resmi Roblox Corporation.
+
+**Aplikasi apa saja yang didukung?**
+Claude (upload ZIP di menu Skills), Claude Code, OpenCode, dan Codex.
+
+**Perlu Blender atau Roblox Studio?**
+Tidak. Studio render lokal memakai Three.js, Chrome/Chromium dengan WebGL, Playwright Core, dan FFmpeg.
+
+**Perlu API key Gemini atau ElevenLabs?**
+Skill ini tidak memanggil API Gemini maupun ElevenLabs, dan tidak butuh API key untuk perencanaan maupun penulisan prompt. Untuk produksi penuh, kamu memakai Gemini di luar skill untuk menyusun naskah dan arahan, lalu merekam suara narator dan karakter sendiri (misalnya lewat ElevenLabs).
+
+**Apakah videonya bisa untuk TikTok, YouTube Shorts, dan Instagram Reels?**
+Ya. Format default-nya vertikal 9:16 (720 × 1280, 30 fps) dengan suara tersinkron dan named captions.
 
 ## How it works
 
